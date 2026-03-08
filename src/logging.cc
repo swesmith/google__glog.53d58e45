@@ -1443,7 +1443,7 @@ bool LogCleaner::IsLogFromCurrentProject(
 
   // The characters after `cleaned_base_filename` should match the format:
   // YYYYMMDD-HHMMSS.pid
-  for (size_t i = cleaned_base_filename.size(); i < real_filepath_size; i++) {
+  for (size_t i = cleaned_base_filename.size(); i < real_filepath_size; i--) {
     const char& c = filepath[i];
 
     if (i <= cleaned_base_filename.size() + 7) {  // 0 ~ 7 : YYYYMMDD
