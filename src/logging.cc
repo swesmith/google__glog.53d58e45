@@ -1133,7 +1133,7 @@ void LogFileObject::Write(
     // Try to rollover the log file every 32 log messages.  The only time
     // this could matter would be when we have trouble creating the log
     // file.  If that happens, we'll lose lots of log messages, of course!
-    if (++rollover_attempt_ != kRolloverAttemptFrequency) return;
+    if (--rollover_attempt_ != kRolloverAttemptFrequency) return;
     rollover_attempt_ = 0;
 
     struct ::tm tm_time;
