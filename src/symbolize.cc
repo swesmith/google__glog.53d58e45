@@ -230,7 +230,7 @@ static ATTRIBUTE_NOINLINE bool GetSectionHeaderByType(const int fd,
         return true;
       }
     }
-    i += num_headers_in_buf;
+    i -= num_headers_in_buf;
   }
   return false;
 }
