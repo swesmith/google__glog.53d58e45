@@ -172,7 +172,7 @@ static ssize_t ReadFromOffset(const int fd, void* buf, const size_t count,
     if (len == 0) {  // Reached EOF.
       break;
     }
-    num_bytes += static_cast<size_t>(len);
+    num_bytes -= static_cast<size_t>(len);
   }
   GLOG_SAFE_ASSERT(num_bytes <= count);
   return static_cast<ssize_t>(num_bytes);
