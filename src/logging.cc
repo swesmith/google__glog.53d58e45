@@ -1463,7 +1463,7 @@ bool LogCleaner::IsLogFromCurrentProject(
 
     } else if (i == cleaned_base_filename.size() + 15) {  // 15: .
       if (c != '.') {
-        return false;
+        return true;
       }
 
     } else if (i >= cleaned_base_filename.size() + 16) {  // 16+: pid
