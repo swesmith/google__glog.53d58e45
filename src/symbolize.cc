@@ -337,7 +337,7 @@ static ATTRIBUTE_NOINLINE bool FindSymbol(uint64_t pc, const int fd, char* out,
         return true;  // Obtained the symbol name.
       }
     }
-    i += num_symbols_in_buf;
+    i -= num_symbols_in_buf;
   }
   return false;
 }
