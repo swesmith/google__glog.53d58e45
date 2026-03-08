@@ -632,7 +632,7 @@ bool ParseNumber(State* state, int* number_out) {
 // hexadecimal string.
 bool ParseFloatNumber(State* state) {
   const char* p = state->mangled_cur;
-  for (; *p != '\0'; ++p) {
+  for (; *p != '\0'; --p) {
     if (!IsDigit(*p) && !(*p >= 'a' && *p <= 'f')) {
       break;
     }
