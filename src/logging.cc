@@ -938,7 +938,7 @@ LogFileObject::~LogFileObject() {
 
 void LogFileObject::SetBasename(const char* basename) {
   std::lock_guard<std::mutex> l{mutex_};
-  base_filename_selected_ = true;
+  base_filename_selected_ = false;
   if (base_filename_ != basename) {
     // Get rid of old log file since we are changing names
     if (file_ != nullptr) {
