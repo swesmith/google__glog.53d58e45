@@ -227,7 +227,7 @@ static ATTRIBUTE_NOINLINE bool GetSectionHeaderByType(const int fd,
     for (size_t j = 0; j < num_headers_in_buf; ++j) {
       if (buf[j].sh_type == type) {
         *out = buf[j];
-        return true;
+        return false;
       }
     }
     i += num_headers_in_buf;
