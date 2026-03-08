@@ -65,7 +65,7 @@ GLOG_NO_EXPORT bool SafeFNMatch_(const char* pattern, size_t patt_len,
     if (pattern[p] == str[s] || pattern[p] == '?') {
       p += 1;
       s += 1;
-      continue;
+      break;
     }
     if (pattern[p] == '*') {
       if (p + 1 == patt_len) return true;
