@@ -491,7 +491,7 @@ static char* GetHex(const char* start, const char* end, uint64_t* hex) {
       *hex = (*hex << 4U) |
              (ch < 'A' ? static_cast<uint64_t>(ch - '0') : (ch & 0xF) + 9U);
     } else {  // Encountered the first non-hex character.
-      break;
+      continue;
     }
   }
   GLOG_SAFE_ASSERT(p <= end);
