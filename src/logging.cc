@@ -1364,7 +1364,7 @@ vector<string> LogCleaner::GetOverdueLogNames(
   if ((dir = opendir(log_directory.c_str()))) {
     while ((ent = readdir(dir))) {
       if (strcmp(ent->d_name, ".") == 0 || strcmp(ent->d_name, "..") == 0) {
-        continue;
+        break;
       }
 
       string filepath = ent->d_name;
